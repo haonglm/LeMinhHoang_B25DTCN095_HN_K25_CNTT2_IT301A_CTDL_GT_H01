@@ -5,7 +5,7 @@
 - **Lớp:** CNTT2
 - **Link repository:** 
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** 
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://share.gemini.google/0ylBy83OQXPI
 
 ## 4.6. Đơn giặt rời hàng chờ
 
